@@ -1,0 +1,817 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Vọng – Bên kia mặt nước | Game hành động pixel Android • MINSON STUDIO</title>
+  <meta name="description" content="Trang tải và Bảo Các chính thức của Vọng – Bên kia mặt nước (MINSON STUDIO). Game hành động pixel Android chơi ngoại tuyến, 5 vũ khí, 4 trùm Cổ Ấn, cốt truyện 7 chương tiếng Việt, không quảng cáo. Tải miễn phí, mua vật phẩm tùy chọn qua VietQR.">
+  <meta name="theme-color" content="#0b0e22">
+  <meta property="og:title" content="Vọng – Bên kia mặt nước • MINSON STUDIO">
+  <meta property="og:description" content="Hành động pixel Android ngoại tuyến: phản đòn, 5 vũ khí, 4 trùm Cổ Ấn, cốt truyện 7 chương tiếng Việt. Không quảng cáo, tải miễn phí.">
+  <link rel="canonical" href="https://vong-minson.pages.dev/">
+  <meta property="og:url" content="https://vong-minson.pages.dev/">
+  <meta property="og:image" content="https://vong-minson.pages.dev/assets/feature-1024x500.png">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/png" href="assets/icon-512.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Lora:ital,wght@0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Bỏ qua đến nội dung chính</a>
+
+  <!-- ============ STICKY HEADER ============ -->
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="Vọng – Bên kia mặt nước, về đầu trang">
+        <img src="assets/icon-512.png" alt="Biểu tượng Vọng" width="40" height="40">
+        <span class="brand-text">
+          <span class="brand-title">VỌNG</span>
+          <span class="brand-sub">MINSON STUDIO</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Điều hướng chính">
+        <a href="#gameplay">Lối chơi</a>
+        <a href="#weapons">Vũ khí</a>
+        <a href="#world">Trùm &amp; Cốt truyện</a>
+        <a href="#gallery">Ảnh game</a>
+        <a href="#shop">Bảo Các</a>
+        <a href="#install">Cài đặt &amp; Xác minh</a>
+        <a href="#faq">Hỏi đáp</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-primary btn-sm header-dl" href="./Vong-1.0.1-release.apk" download data-sync-download>Tải APK <span data-sync-version>v1.0.1</span></a>
+        <button class="nav-toggle" id="navToggle" type="button" aria-label="Mở menu điều hướng" aria-expanded="false" aria-controls="mobileDrawer">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="mobile-drawer" id="mobileDrawer" aria-label="Menu di động">
+    <a href="#gameplay">Lối chơi</a>
+    <a href="#weapons">5 Vũ khí &amp; Tuyệt kỹ</a>
+    <a href="#world">4 Trùm &amp; Cốt truyện 7 chương</a>
+    <a href="#gallery">Hình ảnh thực tế</a>
+    <a href="#shop">Bảo Các &amp; Thanh toán VietQR</a>
+    <a href="#install">Cài đặt &amp; Kiểm tra SHA-256</a>
+    <a href="#founder">Tâm thư &amp; Góp ý</a>
+    <a href="#faq">Câu hỏi thường gặp</a>
+    <a href="privacy-policy.html">Chính sách Quyền riêng tư</a>
+    <a class="btn btn-primary drawer-cta" href="./Vong-1.0.1-release.apk" download data-sync-download data-sync-label>Tải APK v1.0.1</a>
+  </nav>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero-wrap" id="top">
+      <canvas id="heroCanvas" aria-hidden="true"></canvas>
+      <div class="wrap hero-grid">
+        <div>
+          <div class="kicker-row">
+            <span>MINSON STUDIO · BẢN PHÁT HÀNH CHÍNH THỨC</span>
+            <span class="version-badge" id="heroVersionBadge"><!-- VONG_BADGE_START -->v1.0.1<!-- VONG_BADGE_END --></span>
+          </div>
+
+          <h1 class="hero-title">VỌNG</h1>
+          <div class="hero-slash" aria-hidden="true"></div>
+          <p class="hero-subtitle">Bên kia mặt nước</p>
+
+          <p class="hero-lead">
+            Hóa thân Người Gác Cầu giữa đêm hội Bến Triều. Canh nhịp phản đòn, lướt xuyên đạn tím để chuyển chiêu, làm chủ 5 vũ khí độc bản và khám phá bí mật bên kia mặt nước trong cốt truyện 7 chương tiếng Việt. <strong>Tải và chơi trọn vẹn miễn phí</strong> — không quảng cáo.
+          </p>
+
+          <div class="cta-row">
+            <span id="heroDownloadSlot"><!-- VONG_BTN_START --><a class='btn btn-primary' href='./Vong-1.0.1-release.apk' download='Vong-1.0.1-release.apk'>Tải APK v1.0.1</a><!-- VONG_BTN_END --></span>
+            <a class="btn btn-secondary" href="#founder">Lời nói đầu</a>
+          </div>
+          <div class="dl-helper-note">Dành cho <strong>Android 7.0+</strong> (tệp <code>.apk</code>). Nếu mở từ <strong>Zalo / Facebook / Messenger</strong> bị báo không hỗ trợ định dạng tệp, hãy chọn <strong>⋮ → Mở bằng trình duyệt (Chrome)</strong>.</div>
+          <div class="dl-alert" id="mobileDownloadHint" role="status" aria-live="polite" hidden></div>
+
+          <div class="release-note">
+            <!-- VONG_NOTES_START -->Vọng 1.0.1 • VietQR duyệt thủ c&#244;ng, xem lại đơn chờ, hướng dẫn kh&#244;i phục v&#224; hỗ trợ giao dịch.<!-- VONG_NOTES_END -->
+          </div>
+
+          <div class="trust-pills">
+            <span class="pill ok">✓ Tải miễn phí</span>
+            <span class="pill cyan">100% Ngoại tuyến</span>
+            <span class="pill cyan">Không quảng cáo</span>
+            <span class="pill">6,19 MB</span>
+            <span class="pill">Android 7.0+ (API 24–35)</span>
+          </div>
+        </div>
+
+        <div class="hero-showcase frame-ornament">
+          <div class="showcase-stage">
+            <img id="heroMainImg" src="assets/feature-1024x500.png" alt="Vọng – Bên kia mặt nước đêm hội Bến Triều">
+          </div>
+          <div class="showcase-caption-bar">
+            <span id="heroCaption">Vọng – Bên kia mặt nước • Đêm hội Bến Triều</span>
+            <button class="zoom-btn" id="heroZoomBtn" type="button">⤢ Phóng to</button>
+          </div>
+          <div class="showcase-thumbs" role="group" aria-label="Chọn ảnh xem trước">
+            <button class="thumb-btn active" type="button" aria-pressed="true" data-src="assets/feature-1024x500.png" data-cap="Vọng – Bên kia mặt nước • Đêm hội Bến Triều">
+              <img src="assets/feature-1024x500.png" alt="Banner chính">
+            </button>
+            <button class="thumb-btn" type="button" aria-pressed="false" data-src="assets/01-menu.png" data-cap="Màn hình chính bên bến nước đêm trăng">
+              <img src="assets/01-menu.png" alt="Màn hình chính">
+            </button>
+            <button class="thumb-btn" type="button" aria-pressed="false" data-src="assets/03-combat.png" data-cap="Chiến đấu tốc độ cao, phản đòn &amp; nối chuỗi">
+              <img src="assets/03-combat.png" alt="Chiến đấu">
+            </button>
+            <button class="thumb-btn" type="button" aria-pressed="false" data-src="assets/04-boss-drum.png" data-cap="Đối đầu đại trùm Trống Đồng — Cổ Ấn I">
+              <img src="assets/04-boss-drum.png" alt="Trùm Trống Đồng">
+            </button>
+            <button class="thumb-btn" type="button" aria-pressed="false" data-src="assets/05-ultimate.png" data-cap="Tuyệt kỹ Nhất Niệm Đoạn Nguyệt kèm Cut-In">
+              <img src="assets/05-ultimate.png" alt="Tuyệt kỹ">
+            </button>
+            <button class="thumb-btn" type="button" aria-pressed="false" data-src="assets/06-story-ch1.png" data-cap="Cốt truyện 7 chương tiếng Việt giàu bí ẩn">
+              <img src="assets/06-story-ch1.png" alt="Cốt truyện Chương I">
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ HIGHLIGHTS STRIP ============ -->
+    <div class="highlights-strip">
+      <div class="wrap highlights-grid reveal">
+        <div class="stat-tile"><div class="stat-num">5</div><div class="stat-label">Vũ khí &amp; Tuyệt kỹ</div></div>
+        <div class="stat-tile"><div class="stat-num">4</div><div class="stat-label">Đại trùm Cổ Ấn</div></div>
+        <div class="stat-tile"><div class="stat-num">7</div><div class="stat-label">Chương cốt truyện</div></div>
+        <div class="stat-tile"><div class="stat-num">7</div><div class="stat-label">Bộ trang phục</div></div>
+        <div class="stat-tile"><div class="stat-num">20</div><div class="stat-label">Thành tựu &amp; Lò Rèn</div></div>
+        <div class="stat-tile"><div class="stat-num cyan">0</div><div class="stat-label">Quảng cáo làm phiền</div></div>
+      </div>
+    </div>
+
+    <!-- ============ GAMEPLAY PILLARS ============ -->
+    <section class="section section-alt" id="gameplay">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="eyebrow">Cảm giác đánh chặt tay</div>
+          <h2 class="section-title">Ba trụ cột làm nên chất riêng của Vọng</h2>
+          <p class="section-desc">Thiết kế tối ưu cho màn hình cảm ứng ngang, phản hồi nhanh từng khung hình và cho phép tự chỉnh vị trí, kích thước, độ mờ nút bấm theo tay bạn.</p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card reveal">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L4 7v6c0 5 3.5 9.2 8 10 4.5-.8 8-5 8-10V7l-8-5z"/><path d="M9 12l2 2 4-4"/></svg>
+            </div>
+            <h3>Phản đòn đúng nhịp &amp; phá thế</h3>
+            <p>Đọc rõ dấu báo đòn của từng loại quái và trùm. Đỡ chuẩn đúng thời khắc để bật lại sát thương, làm choáng phá thế, khắc ấn và tích nhanh thanh Tuyệt kỹ điện ảnh.</p>
+            <span class="pillar-meta">Khoảng nghỉ Sơ hở riêng từng Boss</span>
+          </article>
+
+          <article class="pillar-card reveal">
+            <div class="pillar-icon cyan" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h7l-1 8 10-12h-7l1-8z"/></svg>
+            </div>
+            <h3>Lướt xuyên đạn tím &amp; móc dây</h3>
+            <p>Lao xuyên qua làn đạn tím, bám neo móc dây lên mái đình và bệ di động để đổi góc tấn công tức thì. Đánh nhanh, di chuyển mượt giữa 12 kiến trúc phòng không lặp lại.</p>
+            <span class="pillar-meta">Chế độ Thường 5 tim • Khó 3 tim</span>
+          </article>
+
+          <article class="pillar-card reveal">
+            <div class="pillar-icon violet" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18"/><path d="M5 7h14"/><path d="M3 14l2-7 2 7a2 2 0 0 1-4 0z"/><path d="M17 14l2-7 2 7a2 2 0 0 1-4 0z"/></svg>
+            </div>
+            <h3>Cân bằng kỹ năng, không Pay-to-Win</h3>
+            <p>Mọi vũ khí được tinh chỉnh để độ chênh thời gian hạ mục tiêu (TTK) luôn dưới 15%. Bạn hoàn toàn phá đảo trọn vẹn 7 chương, cả Liên chiến và độ khó Khó bằng vũ khí miễn phí.</p>
+            <span class="pillar-meta">Thử miễn phí mọi vũ khí &amp; skin VIP</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ INTERACTIVE WEAPON ARMORY ============ -->
+    <section class="section" id="weapons">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="eyebrow">Tủ vũ khí &amp; Tuyệt kỹ</div>
+          <h2 class="section-title">5 vũ khí độc bản — 5 phong cách chiến đấu</h2>
+          <p class="section-desc">Chạm vào từng vũ khí để xem tranh nguyên bản, câu hô chiêu, chỉ số thực tế trong game và cách mở khóa minh bạch.</p>
+        </div>
+
+        <div class="armory-panel frame-ornament reveal" id="armoryPanel">
+          <div class="armory-stage" id="armoryStage">
+            <span class="armory-index" id="wpnIndex">VŨ KHÍ 01 / 05</span>
+            <span class="armory-vip" id="wpnVip">CƠ BẢN</span>
+            <img id="wpnImg" src="assets/weapon-0.png" alt="Vũ khí Hồng Nguyệt" width="512" height="512">
+          </div>
+
+          <div class="armory-info">
+            <div class="weapon-tabs" role="tablist" aria-label="Chọn vũ khí">
+              <button class="wpn-tab active" type="button" role="tab" aria-selected="true">
+                <img src="assets/weapon-0.png" alt="">
+                <span>Hồng Nguyệt</span>
+              </button>
+              <button class="wpn-tab" type="button" role="tab" aria-selected="false">
+                <img src="assets/weapon-1.png" alt="">
+                <span>Song Ảnh</span>
+              </button>
+              <button class="wpn-tab" type="button" role="tab" aria-selected="false">
+                <img src="assets/weapon-2.png" alt="">
+                <span>Thiên Trụ</span>
+              </button>
+              <button class="wpn-tab" type="button" role="tab" aria-selected="false">
+                <img src="assets/weapon-3.png" alt="">
+                <span>Liên Tinh</span>
+              </button>
+              <button class="wpn-tab" type="button" role="tab" aria-selected="false">
+                <img src="assets/weapon-4.png" alt="">
+                <span>Hắc Liêm</span>
+              </button>
+            </div>
+
+            <div class="wpn-header">
+              <h3 class="wpn-name" id="wpnName">Hồng Nguyệt</h3>
+              <span class="wpn-ult-name" id="wpnUlt">Tuyệt kỹ: Nhất Niệm Đoạn Nguyệt</span>
+            </div>
+
+            <blockquote class="wpn-quote" id="wpnQuote">“Một đường cắt trăng — Đoạn Nguyệt!”</blockquote>
+
+            <span class="wpn-unlock" id="wpnUnlock">Miễn phí ngay từ đầu</span>
+
+            <p class="wpn-trait" id="wpnTrait">Phản chuẩn khắc ấn, chém kết nổ ấn và hồi Phản.</p>
+
+            <div class="stats-list" id="wpnStats" aria-label="Chỉ số vũ khí"></div>
+
+            <div class="armory-foot">
+              <span class="armory-perk" id="wpnPerk">Chuỗi kiếm 4 nhịp linh hoạt • Dễ làm quen, rất mạnh khi phản đòn đúng nhịp.</span>
+              <a class="btn btn-secondary btn-sm" href="#shop">Xem giá Bảo Các</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ BOSSES & STORY ============ -->
+    <section class="section section-alt" id="world">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="eyebrow">Thế giới Bến Triều</div>
+          <h2 class="section-title">4 Đại trùm Cổ Ấn &amp; Khế Ước Bến Triều</h2>
+          <p class="section-desc">Mỗi đấu trường mang một bầu không khí, nhịp chiêu và dáng nghỉ Sơ hở riêng — không spoil kết cục để bạn tự khám phá trọn vẹn.</p>
+        </div>
+
+        <figure class="boss-banner reveal" data-lightbox data-src="assets/bosses.png" data-cap="4 đấu trường đại trùm: Trống Đồng, Nhện Đèn, Người Canh Giờ và Con Mắt Thủy Triều">
+          <img src="assets/bosses.png" alt="4 đấu trường đại trùm Cổ Ấn trong Vọng">
+        </figure>
+
+        <div class="bosses-grid reveal">
+          <article class="boss-card">
+            <span class="boss-seal">Cổ Ấn I</span>
+            <h3>Trống Đồng</h3>
+            <p>Hộ đê cổ đại gác đầu cầu Bến Triều. Cuộc đấu 1v1 sạch sẽ giúp người chơi mới làm chủ nhịp phản đòn và phá thế.</p>
+            <span class="boss-tag">Hạ xong mở Song Ảnh miễn phí</span>
+          </article>
+          <article class="boss-card">
+            <span class="boss-seal">Cổ Ấn II</span>
+            <h3>Nhện Đèn</h3>
+            <p>Chủ nhân Chợ Treo với tám chân đao sơn mài, giăng tơ tím và gọi đàn Chu Ty — Huyết Điệp giữa đêm hội.</p>
+            <span class="boss-tag">Hạ xong mở Thiên Trụ miễn phí</span>
+          </article>
+          <article class="boss-card">
+            <span class="boss-seal">Cổ Ấn III</span>
+            <h3>Người Canh Giờ</h3>
+            <p>Khóa chặt đêm hội ở giờ thứ 13 bằng đại kiếm kim phút, dịch chuyển giả chiêu và tàn ảnh thời gian chớp nhoáng.</p>
+            <span class="boss-tag">Đòi hỏi đọc nhịp &amp; lướt chuẩn</span>
+          </article>
+          <article class="boss-card">
+            <span class="boss-seal">Cổ Ấn IV</span>
+            <h3>Con Mắt Thủy Triều</h3>
+            <p>Thực thể ngự trị giữa mặt gương nứt vỡ nơi đáy sông, canh giữ khế ước trăm năm giữa hai bờ Bến Triều.</p>
+            <span class="boss-tag">Thử thách đỉnh cao • Liên chiến</span>
+          </article>
+        </div>
+
+        <div class="story-box reveal">
+          <div class="story-img" data-lightbox data-src="assets/06-story-ch1.png" data-cap="Chương I • Bóng Không Đáp — Đêm hội trăm năm trên cầu Bến Triều">
+            <img src="assets/06-story-ch1.png" alt="Cảnh cốt truyện Chương I – Bóng Không Đáp">
+          </div>
+          <div class="story-copy">
+            <h3>Cốt truyện 7 chương: “Khế Ước Bến Triều”</h3>
+            <p>Giữa đêm hội trăm năm, bóng của em gái An dưới sông bất ngờ ngừng đáp lại. Lần theo vết nứt trên mặt nước, Người Gác Cầu phát hiện một Phố Ngược ẩn mình nơi đáy sông — và sự thật về người đang gánh thay giông bão.</p>
+            <ol class="chapters-list">
+              <li><strong>Ch.I</strong> Bóng Không Đáp</li>
+              <li><strong>Ch.II</strong> Phố Dưới Đáy Sông</li>
+              <li><strong>Ch.III</strong> Lồng Tơ Phố Ngược</li>
+              <li><strong>Ch.IV</strong> Kẻ Gánh Giông Bão</li>
+              <li><strong>Ch.V</strong> Bí Mật Song Diện</li>
+              <li><strong>Ch.VI</strong> Phá Khế Ước</li>
+              <li class="full"><strong>Ch.VII</strong> Bình Minh Hai Bờ</li>
+            </ol>
+            <p class="story-note">✦ Kết hợp hoạt cảnh pixel và thoại chạm-để-tiếp, có nhánh lời thoại thay đổi theo cách bạn đối mặt đạn tím.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SCREENSHOT GALLERY ============ -->
+    <section class="section" id="gallery">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="eyebrow">Hình ảnh thực tế</div>
+          <h2 class="section-title">Ảnh chụp trực tiếp từ trong game</h2>
+          <p class="section-desc">Toàn bộ ảnh đều kết xuất từ phiên bản thật, không chỉnh sửa dựng cảnh. Nhấn vào bất kỳ ảnh nào để phóng to toàn màn hình.</p>
+        </div>
+
+        <div class="gallery-grid reveal">
+          <figure class="shot-card" tabindex="0" role="button" data-lightbox data-src="assets/01-menu.png" data-cap="Màn hình chính đêm hội Bến Triều (v1.0.1)">
+            <img src="assets/01-menu.png" alt="Màn hình chính" loading="lazy">
+            <figcaption>Màn hình chính đêm hội Bến Triều</figcaption>
+          </figure>
+          <figure class="shot-card" tabindex="0" role="button" data-lightbox data-src="assets/02-weapons.png" data-cap="Tủ vũ khí với chỉ số, Lò Rèn &amp; tranh nguyên bản">
+            <img src="assets/02-weapons.png" alt="Tủ vũ khí" loading="lazy">
+            <figcaption>Tủ vũ khí &amp; Lò Rèn nâng cấp 3 bậc</figcaption>
+          </figure>
+          <figure class="shot-card" tabindex="0" role="button" data-lightbox data-src="assets/03-combat.png" data-cap="Chiến đấu tốc độ cao, nối chuỗi &amp; phản đòn đúng nhịp">
+            <img src="assets/03-combat.png" alt="Chiến đấu" loading="lazy">
+            <figcaption>Chiến đấu tốc độ cao &amp; phản đòn</figcaption>
+          </figure>
+          <figure class="shot-card" tabindex="0" role="button" data-lightbox data-src="assets/04-boss-drum.png" data-cap="Đấu trùm Trống Đồng — Cổ Ấn I · Trống Gọi Thủy Triều">
+            <img src="assets/04-boss-drum.png" alt="Trùm Trống Đồng" loading="lazy">
+            <figcaption>Đấu trùm Trống Đồng — Cổ Ấn I</figcaption>
+          </figure>
+          <figure class="shot-card" tabindex="0" role="button" data-lightbox data-src="assets/05-ultimate.png" data-cap="Tuyệt kỹ Nhất Niệm Đoạn Nguyệt kèm Cut-In điện ảnh">
+            <img src="assets/05-ultimate.png" alt="Tuyệt kỹ Hồng Nguyệt" loading="lazy">
+            <figcaption>Tuyệt kỹ Cut-In &amp; câu hô chiêu</figcaption>
+          </figure>
+          <figure class="shot-card" tabindex="0" role="button" data-lightbox data-src="assets/06-story-ch1.png" data-cap="Cốt truyện 7 chương tiếng Việt mở khóa theo tiến độ">
+            <img src="assets/06-story-ch1.png" alt="Cốt truyện Chương I" loading="lazy">
+            <figcaption>Cốt truyện 7 chương tiếng Việt</figcaption>
+          </figure>
+          <figure class="shot-card" tabindex="0" role="button" data-lightbox data-src="assets/wardrobe.png" data-cap="Tủ Trang Phục gồm 5 bộ Ngọc Ký Ức miễn phí &amp; 2 bộ VIP">
+            <img src="assets/wardrobe.png" alt="Tủ trang phục" loading="lazy">
+            <figcaption>Tủ trang phục 7 bộ có xem trước động</figcaption>
+          </figure>
+          <figure class="shot-card" tabindex="0" role="button" data-lightbox data-src="assets/bosses.png" data-cap="4 đấu trường đại trùm Cổ Ấn với hiệu ứng môi trường riêng">
+            <img src="assets/bosses.png" alt="4 đấu trường boss" loading="lazy">
+            <figcaption>4 đấu trường đại trùm riêng biệt</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SHOP / BẢO CÁC ============ -->
+    <section class="section section-alt" id="shop">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="eyebrow">Cửa hàng minh bạch • VietQR</div>
+          <h2 class="section-title">Bảo Các — Mua một lần, sở hữu vĩnh viễn</h2>
+          <p class="section-desc">Giá công khai đúng theo máy chủ cửa hàng của game. Mọi vũ khí và trang phục trả phí đều cho phép <strong>thử miễn phí trong Phòng Luyện Tập</strong> trước khi bạn quyết định mua. Mọi khoản ủng hộ tự nguyện đều được dùng để duy trì máy chủ, tiếp tục cải tiến game và chuẩn bị đưa Vọng lên Google Play (CH Play).</p>
+        </div>
+
+        <div class="compare-banner reveal">
+          <div class="compare-col free">
+            <h3>✓ Chơi Miễn Phí 100%</h3>
+            <ul>
+              <li>Toàn bộ 7 chương cốt truyện, 12 kiến trúc phòng &amp; 4 đại trùm</li>
+              <li>Hồng Nguyệt (từ đầu), Song Ảnh (hạ Boss 1), Thiên Trụ (hạ Boss 2)</li>
+              <li>5 bộ trang phục mở bằng Ngọc Ký Ức &amp; 20 thành tựu thưởng Ngọc Rèn</li>
+              <li>Chế độ Liên chiến, Phòng luyện tập &amp; chơi ngoại tuyến không quảng cáo</li>
+            </ul>
+          </div>
+          <div class="compare-col paid">
+            <h3>◆ Bảo Các Ủng Hộ (Tùy chọn)</h3>
+            <ul>
+              <li>Không gacha, không hòm may rủi, không gói tháng, không ép nạp</li>
+              <li>Mua một lần duy nhất qua VietQR — sở hữu vĩnh viễn, khôi phục khi đổi máy</li>
+              <li>Mở khóa vũ khí kèm sẵn Cấp 2 &amp; hiệu ứng vệt bước chân/nhảy/lướt VIP</li>
+              <li>2 trang phục đặc biệt mặc kèm được cho toàn bộ 5 vũ khí</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Lọc danh mục Bảo Các">
+          <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">Tất cả (6)</button>
+          <button class="filter-btn" type="button" data-filter="weapon" aria-pressed="false">Vũ khí (3)</button>
+          <button class="filter-btn" type="button" data-filter="bundle" aria-pressed="false">Gói tiết kiệm (1)</button>
+          <button class="filter-btn" type="button" data-filter="skin" aria-pressed="false">Trang phục VIP (2)</button>
+        </div>
+
+        <div class="shop-grid reveal">
+          <article class="sku-card" data-category="weapon">
+            <div class="sku-top">
+              <span class="sku-badge">Mở sớm</span>
+              <span class="sku-code">weapon_2</span>
+            </div>
+            <div class="sku-visual">
+              <div class="sku-thumb"><img src="assets/weapon-2.png" alt="Thiên Trụ · Lôi Đình"></div>
+              <div>
+                <h3 class="sku-title">Thiên Trụ · Lôi Đình</h3>
+                <div class="sku-cat">Trọng búa phá giáp • VIP I</div>
+              </div>
+            </div>
+            <div class="sku-price-row">
+              <span class="sku-price">9.000đ</span>
+            </div>
+            <p class="sku-desc">Hoặc mở <strong>hoàn toàn miễn phí</strong> bằng cách hạ Boss 2 Nhện Đèn trong game.</p>
+            <ul class="sku-perks">
+              <li>Sẵn Cấp 2, rèn Cấp 3 chỉ tốn 6 Ngọc Rèn</li>
+              <li>Vệt lôi vàng khi chạy &amp; Nhảy Lôi Đình</li>
+            </ul>
+            <div class="sku-foot">Thử Free tại Phòng tập • Mua trong Bảo Các</div>
+          </article>
+
+          <article class="sku-card" data-category="weapon">
+            <div class="sku-top">
+              <span class="sku-badge pink">Tầm xa VIP</span>
+              <span class="sku-code">weapon_3</span>
+            </div>
+            <div class="sku-visual">
+              <div class="sku-thumb"><img src="assets/weapon-3.png" alt="Liên Tinh · Ngân Hà"></div>
+              <div>
+                <h3 class="sku-title">Liên Tinh · Ngân Hà</h3>
+                <div class="sku-cat">Cung sao tầm trung • VIP II</div>
+              </div>
+            </div>
+            <div class="sku-price-row">
+              <span class="sku-price">19.000đ</span>
+            </div>
+            <p class="sku-desc">Khắc 3 Tinh Ấn nổ lan diện rộng, mũi tên cuối xuyên mục tiêu làm chủ tầm trung.</p>
+            <ul class="sku-perks">
+              <li>Sẵn Cấp 2, rèn Cấp 3 chỉ tốn 6 Ngọc Rèn</li>
+              <li>Vệt sao băng, Nhảy &amp; Lướt Ngân Hà</li>
+            </ul>
+            <div class="sku-foot">Thử Free tại Phòng tập • Mua trong Bảo Các</div>
+          </article>
+
+          <article class="sku-card" data-category="weapon">
+            <div class="sku-top">
+              <span class="sku-badge violet">Đỉnh cao</span>
+              <span class="sku-code">weapon_4</span>
+            </div>
+            <div class="sku-visual">
+              <div class="sku-thumb"><img src="assets/weapon-4.png" alt="Hắc Liêm · Vực Thẳm"></div>
+              <div>
+                <h3 class="sku-title">Hắc Liêm · Vực Thẳm</h3>
+                <div class="sku-cat">Lưỡi hái vực sâu • VIP III</div>
+              </div>
+            </div>
+            <div class="sku-price-row">
+              <span class="sku-price">29.000đ</span>
+            </div>
+            <p class="sku-desc">Xoáy liềm gom quái, nổ Vực Ấn, chém tan đạn và Hút Hồn hồi +1 tim.</p>
+            <ul class="sku-perks">
+              <li>Sẵn Cấp 2, rèn Cấp 3 chỉ tốn 6 Ngọc Rèn</li>
+              <li>Vệt trăng tím, Nhảy &amp; Lướt Nhật Thực</li>
+            </ul>
+            <div class="sku-foot">Thử Free tại Phòng tập • Mua trong Bảo Các</div>
+          </article>
+
+          <article class="sku-card featured" data-category="bundle">
+            <div class="sku-top">
+              <span class="sku-badge gold">Khuyên dùng</span>
+              <span class="sku-code">bundle_all3</span>
+            </div>
+            <div class="sku-visual">
+              <div class="sku-bundle-thumbs" aria-hidden="true">
+                <img src="assets/weapon-2.png" alt="">
+                <img src="assets/weapon-3.png" alt="">
+                <img src="assets/weapon-4.png" alt="">
+              </div>
+              <div>
+                <h3 class="sku-title">Gói Trọn Bộ (3 Vũ khí)</h3>
+                <div class="sku-cat">Thiên Trụ + Liên Tinh + Hắc Liêm</div>
+              </div>
+            </div>
+            <div class="sku-price-row">
+              <span class="sku-price">45.000đ</span>
+              <span class="sku-orig">57.000đ</span>
+              <span class="sku-save">Tiết kiệm 12.000đ</span>
+            </div>
+            <p class="sku-desc">Tổng giá lẻ 3 vũ khí là 57.000đ (9k + 19k + 29k). Mua trọn bộ giảm ngay <strong>12.000đ</strong> và tự động trừ tiền các món bạn đã sở hữu.</p>
+            <ul class="sku-perks">
+              <li>Mở vĩnh viễn cả 3 vũ khí ở sẵn Cấp 2</li>
+              <li>Đủ bộ vệt bước chân, Nhảy &amp; Lướt VIP I–III</li>
+            </ul>
+            <div class="sku-foot">Tự trừ món đã sở hữu • Khôi phục mọi máy</div>
+          </article>
+
+          <article class="sku-card" data-category="skin">
+            <div class="sku-top">
+              <span class="sku-badge pink">Đặc biệt</span>
+              <span class="sku-code">skin_5</span>
+            </div>
+            <div class="sku-visual">
+              <div class="sku-thumb"><img src="assets/icon-512.png" alt="Skin Huyết Long Sát"></div>
+              <div>
+                <h3 class="sku-title">Skin Huyết Long Sát</h3>
+                <div class="sku-cat">Trang phục VIP • Mặc mọi vũ khí</div>
+              </div>
+            </div>
+            <div class="sku-price-row">
+              <span class="sku-price">8.000đ</span>
+            </div>
+            <p class="sku-desc">Giáp vảy rồng đỏ thẫm, đôi sừng huyết long, ấn hỏa long xoay và khăn lửa bắn tàn lửa.</p>
+            <ul class="sku-perks">
+              <li>Thay đổi ngoại hình &amp; hiệu ứng thuần thẩm mỹ</li>
+              <li>Dùng chung cho cả 5 vũ khí trong game</li>
+            </ul>
+            <div class="sku-foot">Mặc thử Free trong Bảo Các &amp; Phòng tập</div>
+          </article>
+
+          <article class="sku-card" data-category="skin">
+            <div class="sku-top">
+              <span class="sku-badge cyan">Thần thoại</span>
+              <span class="sku-code">skin_6</span>
+            </div>
+            <div class="sku-visual">
+              <div class="sku-thumb"><img src="assets/icon-512.png" alt="Skin Thần Ảnh Nhật Nguyệt"></div>
+              <div>
+                <h3 class="sku-title">Skin Thần Ảnh Nhật Nguyệt</h3>
+                <div class="sku-cat">Trang phục VIP • Mặc mọi vũ khí</div>
+              </div>
+            </div>
+            <div class="sku-price-row">
+              <span class="sku-price">18.000đ</span>
+            </div>
+            <p class="sku-desc">Thiên y ngân hà lam ngọc, Mặt Trời &amp; Trăng Khuyết quay quanh, hoa sen tinh tú và bụi sao.</p>
+            <ul class="sku-perks">
+              <li>Hiệu ứng ánh sáng rực rỡ nhất Bến Triều</li>
+              <li>Dùng chung cho cả 5 vũ khí trong game</li>
+            </ul>
+            <div class="sku-foot">Mặc thử Free trong Bảo Các &amp; Phòng tập</div>
+          </article>
+        </div>
+
+        <div class="wardrobe-strip reveal">
+          <img src="assets/wardrobe.png" alt="Tủ trang phục trong game Vọng" data-lightbox data-src="assets/wardrobe.png" data-cap="Tủ Trang Phục — 5 bộ Ngọc Ký Ức miễn phí &amp; 2 bộ VIP">
+          <div>
+            <h3>Tủ Trang Phục 7 bộ (5 bộ cày miễn phí + 2 bộ VIP)</h3>
+            <p>Không nạp vẫn sưu tầm được trọn bộ 5 trang phục đẹp mắt từ Ngọc Ký Ức khi khám phá trò chơi — mỗi bộ đều có bảng màu giáp, mắt, mũ/sừng và hiệu ứng riêng.</p>
+            <div class="skin-chips">
+              <span class="skin-chip">Hồng Diệp (Mặc định)</span>
+              <span class="skin-chip">Ngọc Triều (3 Ngọc)</span>
+              <span class="skin-chip">Kim Ô (7 Ngọc)</span>
+              <span class="skin-chip">Vọng Âm (12 Ngọc)</span>
+              <span class="skin-chip">Bình Minh (17 Ngọc)</span>
+              <span class="skin-chip vip">★ Huyết Long Sát (8k)</span>
+              <span class="skin-chip vip">★ Thần Ảnh Nhật Nguyệt (18k)</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="vietqr-box reveal">
+          <div class="vietqr-head">
+            <h3>Quy trình thanh toán VietQR minh bạch (bản 1.0.1)</h3>
+            <span class="pill cyan">Duyệt thủ công an toàn • 0đ phí trung gian</span>
+          </div>
+          <div class="vietqr-steps">
+            <div class="vq-step">
+              <div class="vq-num">1</div>
+              <h4>Tạo đơn trong Bảo Các</h4>
+              <p>Chọn vật phẩm trực tiếp trong game để nhận mã đơn <code>VONG…</code> và mã QR ngân hàng đúng số tiền.</p>
+            </div>
+            <div class="vq-step">
+              <div class="vq-num">2</div>
+              <h4>Quét VietQR chuyển khoản</h4>
+              <p>Mở app ngân hàng Việt Nam bất kỳ quét QR, kiểm tra đúng số tiền và giữ nguyên nội dung chuyển khoản.</p>
+            </div>
+            <div class="vq-step">
+              <div class="vq-num">3</div>
+              <h4>Báo chuyển &amp; đối chiếu</h4>
+              <p>Bấm <strong>“Tôi đã chuyển khoản”</strong>. MINSON STUDIO kiểm tra giao dịch thực nhận và duyệt trực tiếp để tránh nhầm lẫn.</p>
+            </div>
+            <div class="vq-step">
+              <div class="vq-num">4</div>
+              <h4>Đồng bộ &amp; giữ mã khôi phục</h4>
+              <p>Vào <strong>Bảo Các → Khôi phục → Đồng bộ ngay</strong>. Quyền sở hữu được ký số RSA-2048 và lưu vĩnh viễn.</p>
+            </div>
+          </div>
+          <div class="vietqr-guarantees">
+            <span><strong>✓</strong> Xem lại đơn đang chờ ngay trong mục Khôi phục</span>
+            <span><strong>✓</strong> Không cần thẻ quốc tế, không lưu mật khẩu ngân hàng</span>
+            <span><strong>✓</strong> Mã khôi phục <code>VONG-XXXX-XXXX</code> &amp; hỗ trợ qua game hoặc email <a href="mailto:leminhsanserorr@gmail.com">leminhsanserorr@gmail.com</a></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ INSTALL & SHA-256 VERIFIER ============ -->
+    <section class="section" id="install">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="eyebrow">An toàn &amp; Minh bạch</div>
+          <h2 class="section-title">Cài đặt APK &amp; Tự kiểm tra SHA-256</h2>
+          <p class="section-desc">Vì phát hành trực tiếp ngoài Play Store, MINSON STUDIO công khai đầy đủ thông số kỹ thuật, quyền ứng dụng và công cụ xác minh tệp APK chạy 100% cục bộ trên máy bạn.</p>
+        </div>
+
+        <div class="install-grid">
+          <div class="panel-card reveal">
+            <h3>4 bước cài đặt an toàn</h3>
+            <ol class="step-list">
+              <li><div>Nhấn nút <strong>Tải APK</strong> ở đầu hoặc cuối trang để tải tệp chính thức từ MINSON STUDIO.</div></li>
+              <li><div>Đối chiếu hoặc kéo tệp <code>.apk</code> vừa tải vào khung <strong>Kiểm tra SHA-256</strong> bên cạnh trước khi mở.</div></li>
+              <li><div>Nếu Android hỏi <em>“Cài ứng dụng không rõ nguồn gốc”</em>, chọn <strong>Cho phép từ nguồn này</strong> — <strong>không tắt Play Protect</strong>.</div></li>
+              <li><div>Cài xong, bạn có thể tắt lại quyền cài từ nguồn này trong Cài đặt. Giữ nguyên bản thử cũ (nếu có) để không mất tiến độ cũ.</div></li>
+            </ol>
+
+            <h3>Thông số &amp; Minh bạch quyền</h3>
+            <table class="spec-table">
+              <tbody>
+                <tr><th>Tên gói (Package)</th><td><code>vn.minhson.vong</code></td></tr>
+                <tr><th>Phiên bản</th><td><strong data-sync-version>1.0.1</strong> (versionCode 41)</td></tr>
+                <tr><th>Dung lượng APK</th><td>6,19 MB (6.191.203 byte)</td></tr>
+                <tr><th>Hệ điều hành</th><td>Android 7.0+ (API 24–35), màn hình ngang</td></tr>
+                <tr><th>Chữ ký số APK</th><td>v2/v3 RSA • <code>AF4B…F2C5</code> (MINSON STUDIO)</td></tr>
+                <tr><th>Quyền ứng dụng</th><td>Chỉ dùng <code>INTERNET</code> cho Bảo Các &amp; khôi phục đơn. Không đọc danh bạ, vị trí, micro hay ảnh.</td></tr>
+                <tr><th>Quảng cáo / Theo dõi</th><td>Không có SDK quảng cáo hoặc phân tích hành vi.</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="panel-card reveal">
+            <h3>Mã kiểm tra toàn vẹn (SHA-256)</h3>
+            <p class="section-desc" style="font-size:13.5px;">Mã chuẩn của tệp APK hiện tại:</p>
+            <code class="sha-display" id="officialSha"><!-- VONG_SHA_START -->391453A5AF684CF1C4CC5B6F06E6E57AE7C23C1251E01B2D57F8E90517BE14CE<!-- VONG_SHA_END --></code>
+
+            <div class="sha-actions">
+              <button class="btn btn-cyan btn-sm" id="copyShaBtn" type="button">Sao chép SHA-256</button>
+              <a class="btn btn-secondary btn-sm" href="./SHA256SUMS.txt" download>Tải SHA256SUMS.txt</a>
+            </div>
+
+            <div class="drop-zone" id="apkDropZone">
+              <input id="apkFileInput" type="file" accept=".apk,application/vnd.android.package-archive" aria-label="Chọn tệp APK để kiểm tra SHA-256">
+              <strong>Kéo thả tệp APK vào đây hoặc chạm để chọn</strong>
+              <span>Xử lý 100% cục bộ trên trình duyệt — tệp KHÔNG được tải lên mạng.</span>
+            </div>
+
+            <div class="verify-result" id="verifyResult" role="status" aria-live="polite"></div>
+
+            <p class="install-note">
+              Lưu ý: Gói chính thức <code>vn.minhson.vong</code> cài song song với bản thử cũ (nếu có). Tiến độ chơi lưu riêng trên máy; chỉ quyền mua tại Bảo Các mới đồng bộ lại được qua mã khôi phục.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FOUNDER MESSAGE & CONTACT ============ -->
+    <section class="section section-alt" id="founder">
+      <div class="wrap">
+        <div class="founder-card frame-ornament reveal">
+          <div class="founder-grid">
+            <div class="founder-letter">
+              <div class="eyebrow">Dự án độc lập đầu tiên • MINSON STUDIO</div>
+              <h2 class="section-title">Gửi những người chơi đầu tiên của Bến Triều</h2>
+              <p>Chào bạn,</p>
+              <p><strong>Vọng – Bên kia mặt nước</strong> là <strong>dự án game độc lập đầu tiên</strong> của mình. Từ từng nét pixel dưới ánh trăng, nhịp phản đòn, âm thanh cho tới 7 chương cốt truyện tiếng Việt đều được làm bằng sự tâm huyết với mong muốn mang lại một trải nghiệm trọn vẹn, tử tế và không làm phiền bạn bằng quảng cáo.</p>
+              <p>Vì là sản phẩm đầu tay nên chắc chắn vẫn còn những điểm có thể làm tốt hơn. Mình rất mong nhận được sự đồng hành của các bạn — từ <strong>những lời góp ý, đánh giá thẳng thắn</strong> (khen hay chê, báo lỗi trên máy bạn, đề xuất cân bằng vũ khí) cho đến những lượt ủng hộ tự nguyện tại Bảo Các — để mình có thêm động lực cải tiến game mỗi ngày và <strong>sớm đưa Vọng lên chính thức Google Play (CH Play)</strong> cho mọi người tải và cập nhật dễ dàng hơn.</p>
+              <p>Cảm ơn bạn đã dành thời gian ghé thăm và thử chơi Vọng. Mọi tin nhắn gửi về mình đều đọc và trân trọng.</p>
+              <div class="founder-sign">— Admin · <span>MINSON STUDIO</span></div>
+            </div>
+
+            <div class="founder-side">
+              <div class="founder-pillars">
+                <div class="fp-item">
+                  <strong>✦ Lắng nghe &amp; cải tiến thật</strong>
+                  <span>Mỗi báo lỗi máy, nhận xét về độ khó, cảm giác đánh hay cốt truyện đều được ghi nhận trực tiếp cho các bản cập nhật <code>1.0.x</code>.</span>
+                </div>
+                <div class="fp-item">
+                  <strong>✦ Hành trình lên CH Play</strong>
+                  <span>Cộng đồng chơi thử, đánh giá sớm và ủng hộ chính là bước đệm lớn nhất để Vọng sớm có mặt trên Google Play.</span>
+                </div>
+                <div class="fp-item">
+                  <strong>✦ Minh bạch &amp; tôn trọng người chơi</strong>
+                  <span>Luôn giữ cam kết không quảng cáo làm phiền, không gacha, không ép nạp — hỗ trợ đối soát giao dịch rõ ràng.</span>
+                </div>
+              </div>
+
+              <div class="contact-box">
+                <div class="contact-label">Email liên hệ, góp ý &amp; hỗ trợ chính thức</div>
+                <a class="contact-email" id="officialEmail" href="mailto:leminhsanserorr@gmail.com">leminhsanserorr@gmail.com</a>
+                <div class="contact-actions">
+                  <a class="btn btn-primary btn-sm" href="mailto:leminhsanserorr@gmail.com?subject=G%C3%B3p%20%C3%BD%20game%20V%E1%BB%8Dng%20v1.0.1">Gửi góp ý &amp; đánh giá</a>
+                  <a class="btn btn-secondary btn-sm" href="mailto:leminhsanserorr@gmail.com?subject=H%E1%BB%97%20tr%E1%BB%A3%20V%E1%BB%8Dng%20v1.0.1">Hỗ trợ &amp; Báo lỗi</a>
+                  <button class="btn btn-cyan btn-sm" id="copyEmailBtn" type="button">Sao chép email</button>
+                </div>
+                <p class="contact-note">Vui lòng không gửi mật khẩu ngân hàng hay mã OTP qua email.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section" id="faq">
+      <div class="wrap">
+        <div class="section-head center reveal">
+          <div class="eyebrow">Giải đáp thắc mắc</div>
+          <h2 class="section-title">Câu hỏi thường gặp</h2>
+          <p class="section-desc">Những điều người chơi hay hỏi nhất trước khi tải và giao dịch tại Bảo Các.</p>
+        </div>
+
+        <div class="faq-list reveal">
+          <details class="faq-item" open>
+            <summary>Game có chơi miễn phí và ngoại tuyến hoàn toàn không?</summary>
+            <div class="faq-body">Có. Bạn tải và chơi trọn vẹn 7 chương cốt truyện, 4 đại trùm, 20 thành tựu, Lò Rèn và 5 bộ trang phục Ngọc Ký Ức miễn phí, không cần mạng và không có quảng cáo. Internet chỉ cần khi bạn mở Bảo Các, thanh toán VietQR hoặc khôi phục quyền mua.</div>
+          </details>
+          <details class="faq-item">
+            <summary>Tải file APK ngoài Play Store có an toàn không?</summary>
+            <div class="faq-body">Tệp APK được ký bằng khóa phát hành riêng của MINSON STUDIO (chuẩn APK v2/v3), không chèn SDK quảng cáo, không xin quyền nhạy cảm (danh bạ, vị trí, micro, ảnh). Bạn có thể tự kiểm tra mã SHA-256 ngay ở mục phía trên và tuyệt đối không cần tắt Play Protect khi cài.</div>
+          </details>
+          <details class="faq-item">
+            <summary>Sau khi chuyển khoản VietQR thì bao lâu nhận được vật phẩm?</summary>
+            <div class="faq-body">Ở bản 1.0.1, MINSON STUDIO duyệt thủ công sau khi đối chiếu tiền thực nhận trên tài khoản ngân hàng để đảm bảo chính xác tuyệt đối. Sau khi bấm <strong>“Tôi đã chuyển khoản”</strong>, hãy chờ duyệt rồi quay lại <strong>Bảo Các → Khôi phục → Đồng bộ ngay</strong>. Không chuyển khoản lại nếu đơn đang chờ duyệt.</div>
+          </details>
+          <details class="faq-item">
+            <summary>Đổi điện thoại hoặc lỡ gỡ game có bị mất đồ đã mua không?</summary>
+            <div class="faq-body">Không mất quyền mua nếu bạn giữ lại <strong>Mã khôi phục</strong> (dạng <code>VONG-XXXX-XXXX</code>) hoặc đã liên kết email trong Bảo Các. Lưu ý mã khôi phục chỉ dùng cho quyền mua, không tự chuyển tiến độ màn chơi lưu trên máy cũ.</div>
+          </details>
+          <details class="faq-item">
+            <summary>Lỡ chuyển nhầm số tiền hoặc quên ghi nội dung VONG thì xử lý thế nào?</summary>
+            <div class="faq-body">Hãy mở <strong>Bảo Các → Khôi phục → Lịch sử &amp; Hỗ trợ</strong> để gửi phiếu báo lỗi (mã <code>TK-…</code>), hoặc gửi email về <a href="mailto:leminhsanserorr@gmail.com">leminhsanserorr@gmail.com</a> kèm mã đơn để mình kiểm tra đối soát. Tuyệt đối không gửi mật khẩu ngân hàng, mã OTP hay mã khôi phục lên bình luận công khai.</div>
+          </details>
+          <details class="faq-item">
+            <summary>Nếu đã mua lẻ Thiên Trụ (9.000đ) rồi mua Gói Trọn Bộ thì sao?</summary>
+            <div class="faq-body">Hệ thống tự động trừ giá các món bạn đã sở hữu trong Gói Trọn Bộ (giá gốc gói 45.000đ so với 57.000đ mua lẻ 3 vũ khí). Bạn không bị trả trùng tiền cho cùng một vũ khí.</div>
+          </details>
+          <details class="faq-item">
+            <summary>Mình đang cài bản thử cũ thì cài bản 1.0.1 có bị ghi đè mất save không?</summary>
+            <div class="faq-body">Không. Bản chính thức dùng tên gói mới <code>vn.minhson.vong</code> nên cài song song độc lập với bản thử cũ. Hãy giữ nguyên bản cũ nếu bạn muốn giữ lại tiến độ chơi trên đó. Nếu Android hỏi mở đơn thanh toán bằng bản nào, hãy chọn đúng bản đã tạo đơn.</div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FINAL CTA ============ -->
+    <section class="final-cta">
+      <div class="wrap">
+        <div class="cta-card frame-ornament reveal">
+          <h2>Sẵn sàng bước lên cầu Bến Triều?</h2>
+          <p>Tải miễn phí bản chính thức Vọng – Bên kia mặt nước, làm chủ nhịp phản đòn và khám phá bí mật ẩn sau đêm hội trăm năm.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary btn-lg" href="./Vong-1.0.1-release.apk" download data-sync-download data-sync-label>Tải APK v1.0.1</a>
+            <a class="btn btn-secondary btn-lg" href="#install">Kiểm tra SHA-256</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="#top">
+            <img src="assets/icon-512.png" alt="Vọng icon" width="40" height="40">
+            <span class="brand-text">
+              <span class="brand-title">VỌNG</span>
+              <span class="brand-sub">Bên kia mặt nước</span>
+            </span>
+          </a>
+          <p>Game hành động pixel Android được phát triển độc lập bởi <strong>MINSON STUDIO</strong>. Gói chính thức <code>vn.minhson.vong</code>.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Khám phá</h4>
+          <ul>
+            <li><a href="#gameplay">Lối chơi cốt lõi</a></li>
+            <li><a href="#weapons">5 Vũ khí &amp; Tuyệt kỹ</a></li>
+            <li><a href="#world">4 Trùm &amp; Cốt truyện</a></li>
+            <li><a href="#shop">Bảo Các &amp; VietQR</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>An toàn &amp; Hỗ trợ</h4>
+          <ul>
+            <li><a href="#install">Hướng dẫn cài đặt &amp; SHA-256</a></li>
+            <li><a href="./SHA256SUMS.txt" download>Tệp SHA256SUMS.txt</a></li>
+            <li><a href="privacy-policy.html">Chính sách Quyền riêng tư</a></li>
+            <li><a href="#founder">Tâm thư &amp; Góp ý</a></li>
+            <li><a href="mailto:leminhsanserorr@gmail.com">Email: leminhsanserorr@gmail.com</a></li>
+            <li><a href="#faq">Câu hỏi thường gặp</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>© 2026 <strong>MINSON STUDIO</strong> · Mọi quyền được bảo lưu. Không cho phép phân phối lại hoặc bán lại khi chưa được phép.</div>
+        <div>Liên hệ &amp; Góp ý: <a href="mailto:leminhsanserorr@gmail.com">leminhsanserorr@gmail.com</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ LIGHTBOX ============ -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Xem ảnh phóng to">
+    <button class="lb-close" id="lbClose" type="button" aria-label="Đóng ảnh">×</button>
+    <div class="lightbox-inner">
+      <button class="lb-btn lb-prev" id="lbPrev" type="button" aria-label="Ảnh trước">‹</button>
+      <img id="lbImg" src="assets/feature-1024x500.png" alt="">
+      <button class="lb-btn lb-next" id="lbNext" type="button" aria-label="Ảnh tiếp theo">›</button>
+      <div class="lightbox-caption" id="lbCaption"></div>
+    </div>
+  </div>
+
+  <script src="assets/site.js" defer></script>
+</body>
+</html>
